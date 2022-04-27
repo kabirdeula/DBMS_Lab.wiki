@@ -234,7 +234,7 @@ Subject (<u>SID</u>, SubName)
 
 5. Find out the name of teacher having maximum and minimum age.
 
-# Relation Algebra 11
+# Relational Algebra 11
 
 Consider the following relational schema:
 
@@ -256,7 +256,7 @@ Offering (branch. course)
 
 5. Find the name of all students who are studying same course.
 
-# Relation Algebra 12
+# Relational Algebra 12
 
 Consider the relational database shown below:
 
@@ -272,7 +272,7 @@ Manager (empName, managerName)
 
 3. Give all manager of 'KEC Publications' a 15% raise in salary.
 
-# Relation Algebra 13
+# Relational Algebra 13
 
 Consider the relational database shown below:
 
