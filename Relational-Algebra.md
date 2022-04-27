@@ -152,7 +152,7 @@ tblTranslator(<u>ID</u>, firstName, lastName)
 
 4. Show the basic information (i.e. ID and title) along with the last name of the corresponding editors in ascending order by id.
 
-5. List all the first names of editors along with the basic book information transalted by them using right outer join on books and editors table.
+5. List all the first names of editors along with the basic book information translated by them using right outer join on books and editors table.
 
 6. Join and display all the records of books and authors table keeping all the records from both table. (use full outer join).
 
@@ -162,7 +162,7 @@ tblTranslator(<u>ID</u>, firstName, lastName)
 
 Consider a following relation:
 
-Suppliers (<u>sID</u>, sNmae, address)
+Suppliers (<u>sID</u>, sName, address)
 
 Parts (<u>pID</u>, pname, color)
 
@@ -174,7 +174,7 @@ Catlog (<u>sID</u>, <u>pID</u>, cost)
 
 3. Increase the cost of catalog by 40%.
 
-4. Change the color of parts to grey whose pid is 101.
+4. Change the color of parts to grey whose pID is 101.
 
 5. Find the name of supplier who supply red color parts.
 
@@ -198,7 +198,7 @@ ApplicationSubmission (<u>jID</u>, <u>appID</u>, submittedDate)
 
 4. Find how many applicants were submitted on 2022/04/07.
 
-5. Find how many jobs are submited by each company.
+5. Find how many jobs are submitted by each company.
 
 # Relational Algebra 10
 
