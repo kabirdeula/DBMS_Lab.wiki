@@ -48,6 +48,8 @@ Food(foName, coName, category)
 
 7. Find the total number of cook working according to shift.
 
+8. Select name of the foods cooked by 'Ramesh'.
+
 # Relational Algebra 03
 
 Consider a following table.
@@ -164,7 +166,7 @@ Consider a following relation:
 
 Suppliers (<u>sID</u>, sName, address)
 
-Parts (<u>pID</u>, pname, color)
+Parts (<u>pID</u>, pName, color)
 
 Catlog (<u>sID</u>, <u>pID</u>, cost)
 
@@ -177,6 +179,18 @@ Catlog (<u>sID</u>, <u>pID</u>, cost)
 4. Change the color of parts to grey whose pID is 101.
 
 5. Find the name of supplier who supply red color parts.
+
+6. Find the pName of parts for which there is some supplier.
+
+7. Find the sName of suppliers who supply every part.
+
+8. Find the sID of suppliers who charge more for some part than average cost of that part (averaged over all the suppliers who supply that part)
+
+9. Find the sID of suppliers who supply every red part.
+
+10. Find the sID of suppliers who supply a red part and a green part.
+
+11. Find the sID of suppliers who supply a red part or a green part.
 
 # Relational Algebra 09
 
@@ -219,3 +233,129 @@ Subject (<u>SID</u>, SubName)
 4. Add one row in Teacher Table.
 
 5. Find out the name of teacher having maximum and minimum age.
+
+# Relation Algebra 11
+
+Consider the following relational schema:
+
+Student (name, <u>rollNumber</u>, address, main)
+
+Admission (<u>rollNumber</u>, course, semester)
+
+Faculty (course, faculty, semester)
+
+Offering (branch. course)
+
+1. The names of students admitted in a particular course in a given semester.
+
+2. Students who have taken all course offered by the faculty 'Amrit'.
+
+3. All the course taken by student 'Amit'.
+
+4. Name all the faculty who had taught student 'Amit'.
+
+5. Find the name of all students who are studying same course.
+
+# Relation Algebra 12
+
+Consider the relational database shown below:
+
+Employee (empName, street, city)
+
+Works (empName, compName, salary)
+
+Manager (empName, managerName)
+
+1. Modify the database so that 'Ajay' now lives in 'Kathmandu'.
+
+2. Give all employees of 'KEC Publications' a 10% raise in salary.
+
+3. Give all manager of 'KEC Publications' a 15% raise in salary.
+
+# Relation Algebra 13
+
+Consider the relational database shown below:
+
+**employees** (<u>employeeID</u>, firstName, lastName, email, phoneNumber, hireDate, <u>jobID</u>, salary, commissionPct, <u>managerID</u>, <u>departmentID</u>)
+
+**departments** (<u>departmentID</u>, departmentName, <u>managerID</u>, <u>locationID</u>, <u>countryID</u>)
+
+**locations** (<u>locationID</u>, streetAddress, postalCode, city, stateProvince)
+
+**countries** (<u>countryID</u>, countryName, <u>regionID</u>)
+
+**jobs** (<u>jobID</u>, jobTitle, minSalary, maxSalary)
+
+**jobHistory** (<u>employeeID</u>, startDate, endDate, <u>jobID</u>, <u>departmentID</u>)
+
+1. Display the last name and salary of employees earning more than 150000.
+
+2. Display the last name and department number for employee number 176.
+
+3. Display the last name and job title of all employees who do not have a manager.
+
+4. Display the last name, salary and commission for all employees who earn commissions.
+
+5. Display the employee number, last name, salary, and the salary increased by 15.5% for each employee.
+
+6. Find the highest, lowest, sum and average salary of all employees.
+
+7. Display the number of people with the same job.
+
+# Relational Algebra 14
+
+Consider the relational database shown below:
+
+Customer (<u>cNo</u>, cName, cAddress, cContact)
+
+Purchase (<u>cNo</u>, <u>pID</u>)
+
+Product (<u>pID</u>, pName, price, quantity)
+
+1. Find the names of all products having price 1000.
+
+2. Find the name of those customers who purchased Dell Laptop.
+
+3. Find the total number of products purchased by customer 'Ram'.
+
+4. Increase price of all products by 5%.
+
+5. Find total price of Apple Mobiles.
+
+# Relational Algebra 15
+
+Consider the relational database shown below:
+
+Department (<u>deptNo</u>, dName, city)
+
+Employee (<u>empID</u>, eName, salary)
+
+Works (<u>deptNo</u>, <u>empID</u>)
+
+1. Insert one record in each table.
+
+2. Display the name of the employees.
+
+3. Find the name of employee whose salary is greater than 10000.
+
+4. Find the department name of the employee 'Binek'.
+
+# Relational Algebra 16
+
+Consider the relational database shown below:
+
+Lecturer (<u>sn</u>, lName, status)
+
+Subject (<u>sCode</u>, sName, credit)
+
+Taught (<u>sCode</u>, <u>sn</u>, semester)
+
+1. Display the name of all lecturers.
+
+2. Display the name of those lecturers whose status is 'Full'.
+
+3. List the name of all the subjects of 6 credit hours.
+
+4. Update the status of lecturer 'John' with 'Sen lecturer'.
+
+5. Delete the lecturer 'John' from the lecturer relation.
